@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-03T15:03:12Z",
+  "updated": "2026-12-04T14:42:49Z",
   "products": {
     "bondora": {
       "rate": 6.0,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "source": "https://goandgrow.eu/en/"
     },
     "mintos": {
       "rate": 10.3,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "source": "https://www.mintos.com/en/statistics/"
     },
     "myinvestor-remunerada": {
       "welcomeRate": 2.5,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "source": "https://myinvestor.es/cuentas-tarjetas/cuentas/",
       "rate": 0.3
     },
     "neverless": {
       "rate": 7.21,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "source": "https://neverless.com/en-eea/invest"
     },
     "openbank-remunerada": {
       "welcomeRate": 3.25,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "source": "https://www.openbank.es/cuenta-remunerada"
     },
     "pibank": {
       "rate": 2.02,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "source": "https://www.pibank.es/cuenta-remunerada/"
     },
     "raisin-bienvenida": {
       "welcomeRate": 3.3,
-      "checked": "2026-12-03",
+      "checked": "2026-12-04",
       "source": "https://www.raisin.com/es-es/s/cuenta-bienvenida/"
     }
   }
