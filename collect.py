@@ -41,6 +41,20 @@ SOURCES = [
         "range": (1, 20),
     },
     {
+        # After Wise's yearly fee. The same page lists GBP and USD, so the pattern is tied to EUR.
+        "id": "wise-interest", "field": "rate",
+        "url": "https://wise.com/es/interest/",
+        "patterns": [r"(\d+\.\d+) ?% en EUR Después de la comisión anual", r"Abre una cuenta EUR (\d+\.\d+) ?%"],
+        "range": (0, 6),
+    },
+    {
+        # Urbanitae's own average for finished equity projects; its loans are listed next to it.
+        "id": "urbanitae", "field": "rate",
+        "url": "https://urbanitae.com/es/estadisticas/",
+        "patterns": [r"proyectos finalizados (\d+(?:\.\d+)?) ?% Plusvalía"],
+        "range": (3, 25),
+    },
+    {
         "id": "mintos", "field": "rate",
         "url": "https://www.mintos.com/en/statistics/",
         "patterns": [r"(\d+\.\d+)% current average interest rate"],
@@ -55,7 +69,7 @@ SOURCES = [
     {
         "id": "pibank", "field": "rate",
         "url": "https://www.pibank.es/cuenta-remunerada/",
-        "patterns": [r"Cuenta Remunerada Pibank (\d+\.\d+)% TAE", r"Remuneraci√≥n al (\d+\.\d+)% TAE"],
+        "patterns": [r"Cuenta Remunerada Pibank (\d+\.\d+)% TAE", r"Remuneración al (\d+\.\d+)% TAE"],
         "range": (0, 6),
     },
     {
@@ -73,7 +87,7 @@ SOURCES = [
     {
         "id": "myinvestor-remunerada", "field": "welcomeRate",
         "url": "https://myinvestor.es/cuentas-tarjetas/cuentas/",
-        "patterns": [r"ll√©vate un (\d+(?:\.\d+)?) ?% TAE", r"Cuenta remunerada al (\d+(?:\.\d+)?) ?%"],
+        "patterns": [r"llévate un (\d+(?:\.\d+)?) ?% TAE", r"Cuenta remunerada al (\d+(?:\.\d+)?) ?%"],
         "range": (0.5, 8),
     },
     {
