@@ -99,6 +99,38 @@ SOURCES = [
 ]
 
 
+# Daily prices of the index funds, so the app can show how each one moved on its last trading day.
+# Funds are priced once a day, after the markets close, so there is nothing fresher to read.
+# Yahoo Finance has no official API: this is the chart data its own pages load, and it can change.
+PRICES = [
+    {"id": "fidelity-msci-world", "symbol": "0P0001CLDK.F"},   # Fidelity MSCI World Index EUR P Acc
+    {"id": "ishares-developed", "symbol": "0P0001AINF.F"},     # iShares Developed World Index (IE) D Acc EUR
+]
+# A fund of a thousand companies does not move more than this in a day; a bigger figure is a data error.
+LARGEST_DAILY_MOVE = 15
+
+
+def read_price(symbol: str):
+    """The latest daily price and how far it moved from the one before, in percent."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?range=1mo&interval=1d"
+    try:
+        request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            result = json.loads(response.read())["chart"]["result"][0]
+        closes = result["indicators"]["quote"][0]["close"]
+        days = [(stamp, close) for stamp, close in zip(result["timestamp"], closes) if close]
+    except Exception as error:  # network trouble, a changed format, an unknown symbol
+        return None, f"could not read the price ({error})"
+    if len(days) < 2:
+        return None, "fewer than two daily prices"
+    (_, before), (stamp, last) = days[-2], days[-1]
+    change = (last / before - 1) * 100
+    if abs(change) > LARGEST_DAILY_MOVE:
+        return None, f"a move of {change:.1f}% in a day is not plausible"
+    date = datetime.datetime.fromtimestamp(stamp, datetime.timezone.utc).date().isoformat()
+    return {"price": round(last, 4), "change": round(change, 3), "priceDate": date}, None
+
+
 def visible_text(page: str) -> str:
     """The page as a reader sees it: no scripts, styles or tags, single spaces, decimal points."""
     page = re.sub(r"<script\b.*?</script>|<style\b.*?</style>", " ", page, flags=re.S | re.I)
@@ -154,6 +186,15 @@ def main() -> int:
         entry["checked"] = today
         entry["source"] = source["url"]
         print(f"OK     {label:38} {value}")
+
+    for fund in PRICES:
+        quote, problem = read_price(fund["symbol"])
+        label = f'{fund["id"]}.price'
+        if quote is None:
+            print(f"KEPT   {label:38} {problem}")
+            continue
+        products.setdefault(fund["id"], {}).update(quote)
+        print(f"OK     {label:38} {quote['price']} ({quote['change']:+.2f}% on {quote['priceDate']})")
 
     feed = {
         "updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
