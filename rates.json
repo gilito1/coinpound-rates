@@ -1,50 +1,50 @@
 {
-  "updated": "2026-12-09T20:44:51Z",
+  "updated": "2026-12-10T22:29:58Z",
   "products": {
     "bondora": {
       "rate": 6.0,
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "source": "https://goandgrow.eu/en/"
     },
     "fidelity-msci-world": {
-      "price": 14.2659,
-      "change": -1.044,
-      "priceDate": "2026-12-07"
+      "price": 14.2986,
+      "change": -0.038,
+      "priceDate": "2026-12-09"
     },
     "ishares-developed": {
-      "price": 28.737,
-      "change": -1.047,
-      "priceDate": "2026-12-07"
+      "price": 28.803,
+      "change": -0.038,
+      "priceDate": "2026-12-09"
     },
     "mintos": {
       "rate": 10.3,
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "source": "https://www.mintos.com/en/statistics/"
     },
     "myinvestor-remunerada": {
       "welcomeRate": 2.5,
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "source": "https://myinvestor.es/cuentas-tarjetas/cuentas/",
       "rate": 0.3
     },
     "neverless": {
       "rate": 7.03,
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "source": "https://neverless.com/en-eea/invest"
     },
     "openbank-remunerada": {
       "welcomeRate": 3.25,
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "source": "https://www.openbank.es/cuenta-remunerada"
     },
     "pibank": {
       "rate": 2.02,
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "source": "https://www.pibank.es/cuenta-remunerada/"
     },
     "raisin-bienvenida": {
       "welcomeRate": 3.3,
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "source": "https://www.raisin.com/es-es/s/cuenta-bienvenida/"
     },
     "urbanitae": {
@@ -54,7 +54,7 @@
     },
     "wise-interest": {
       "rate": 2.32,
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "source": "https://wise.com/es/interest/"
     }
   }
