@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-13T21:23:21Z",
+  "updated": "2026-12-15T01:26:17Z",
   "products": {
     "bondora": {
       "rate": 6.0,
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "source": "https://goandgrow.eu/en/"
     },
     "fidelity-msci-world": {
-      "price": 14.0541,
-      "change": -1.71,
-      "priceDate": "2026-12-10"
+      "price": 14.0333,
+      "change": -0.148,
+      "priceDate": "2026-12-11"
     },
     "ishares-developed": {
-      "price": 28.313,
-      "change": -1.701,
-      "priceDate": "2026-12-10"
+      "price": 28.269,
+      "change": -0.155,
+      "priceDate": "2026-12-11"
     },
     "mintos": {
       "rate": 10.3,
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "source": "https://www.mintos.com/en/statistics/"
     },
     "myinvestor-remunerada": {
       "welcomeRate": 2.5,
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "source": "https://myinvestor.es/cuentas-tarjetas/cuentas/",
       "rate": 0.3
     },
     "neverless": {
-      "rate": 7.01,
-      "checked": "2026-12-13",
+      "rate": 6.99,
+      "checked": "2026-12-15",
       "source": "https://neverless.com/en-eea/invest"
     },
     "openbank-remunerada": {
       "welcomeRate": 3.25,
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "source": "https://www.openbank.es/cuenta-remunerada"
     },
     "pibank": {
       "rate": 2.02,
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "source": "https://www.pibank.es/cuenta-remunerada/"
     },
     "raisin-bienvenida": {
       "welcomeRate": 3.3,
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "source": "https://www.raisin.com/es-es/s/cuenta-bienvenida/"
     },
     "urbanitae": {
       "rate": 11.1,
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "source": "https://urbanitae.com/es/estadisticas/"
     },
     "wise-interest": {
       "rate": 2.32,
-      "checked": "2026-12-13",
+      "checked": "2026-12-15",
       "source": "https://wise.com/es/interest/"
     }
   }
