@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:14:04Z",
+  "updated": "2026-12-16T17:05:08Z",
   "products": {
     "bondora": {
       "rate": 6.0,
@@ -17,7 +17,7 @@
       "priceDate": "2026-12-14"
     },
     "mintos": {
-      "rate": 10.3,
+      "rate": 10.31,
       "checked": "2026-12-16",
       "source": "https://www.mintos.com/en/statistics/"
     },
